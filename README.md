@@ -1,23 +1,4 @@
-🛒 Amazon E-commerce Products Reviews Dataset Analysis
 
-Analyze Amazon product review data.
-
-Understand customer ratings and feedback.
-
-Identify highly rated and low-rated products.
-
-Explore product review distributions.
-
-Analyze customer satisfaction patterns.
-
-Discover trends in product performance.
-
-Generate meaningful business insights through data visualization.
-
-
-🛠️ Technologies & Tools Used
-
-Technology
 
 Purpose
 
