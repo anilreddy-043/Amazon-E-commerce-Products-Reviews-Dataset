@@ -1,26 +1,4 @@
-Seaborn
 
-Statistical Visualization
-
-Jupyter Notebook
-
-Data Analysis Environment
-
-📂 Project Structure
-
-Amazon-E-commerce-Products-Reviews-Dataset/
-│
-├── Dataset/
-│   └── amazon_reviews.csv
-│
-├── Notebooks/
-│   └── Amazon_Reviews_Analysis.ipynb
-│
-├── Images/
-│   └── visualizations.png
-│
-├── README.md
-└── requirements.txt
 
 Note: Update the folder and file names according to your actual repository structure.
 
