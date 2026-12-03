@@ -220,8 +220,3 @@ GitHub: [contact me](https://github.com/anilreddy-043)
 
 LinkedIn: [contact me](https://www.linkedin.com/in/anil-reddy-seelam/)
 
-⭐ Support
-
-If you find this project useful, please give it a ⭐ on GitHub!
-
-Developed with ❤️ using Python and Data Analytics.
