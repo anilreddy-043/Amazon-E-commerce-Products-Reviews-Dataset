@@ -1,23 +1,3 @@
-
-
-Purpose
-
-Python
-
-Programming Language
-
-Pandas
-
-Data Cleaning and Manipulation
-
-NumPy
-
-Numerical Operations
-
-Matplotlib
-
-Data Visualization
-
 Seaborn
 
 Statistical Visualization
