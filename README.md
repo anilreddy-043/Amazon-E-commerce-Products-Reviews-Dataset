@@ -220,3 +220,7 @@ GitHub: [contact me](https://github.com/anilreddy-043)
 
 LinkedIn: [contact me](https://www.linkedin.com/in/anil-reddy-seelam/)
 
+
+⭐ If you find this project interesting, consider giving this repository a star!
+
+**#Python #WebScraping #DataEngineering #ETL #DataPipeline #DataScience #Pandas #BeautifulSoup**
